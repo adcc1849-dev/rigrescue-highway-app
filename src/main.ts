@@ -175,7 +175,7 @@ function buildHeader(): HTMLElement {
         el('p', {}, '24×7 Highway Truck Mechanic & Breakdown Ecosystem'),
       ),
     ),
-    el('div', { class: 'nav-actions' }}, tabsNav, themeBtn),
+    el('div', { class: 'nav-actions' }, tabsNav, themeBtn),
   );
 }
 
